@@ -4638,6 +4638,13 @@ tsutils@^3.21.0:
   dependencies:
     tslib "^1.8.1"
 
+turbo@^1.0.2:
+  version "1.0.2"
+  resolved "https://registry.yarnpkg.com/turbo/-/turbo-1.0.2.tgz#2039744814e35ebfa9d5b9f9e212d8035bafdd96"
+  integrity sha512-/HX26/lE5uhunJr83QCfddaJjxwBRLFdZ/Kq7fl2lhh63B769By/5QDoxt4dPiJyKClmcrl6hiU2o916RF8yEw==
+  dependencies:
+    zlib "^1.0.5"
+
 type-check@^0.4.0, type-check@~0.4.0:
   version "0.4.0"
   resolved "https://registry.yarnpkg.com/type-check/-/type-check-0.4.0.tgz#07b8203bfa7056c0657050e3ccd2c37730bab8f1"
@@ -4950,3 +4957,8 @@ yargs@^16.0.3, yargs@^16.2.0:
     string-width "^4.2.0"
     y18n "^5.0.5"
     yargs-parser "^20.2.2"
+
+zlib@^1.0.5:
+  version "1.0.5"
+  resolved "https://registry.yarnpkg.com/zlib/-/zlib-1.0.5.tgz#6e7c972fc371c645a6afb03ab14769def114fcc0"
+  integrity sha1-bnyXL8NxxkWmr7A6sUdp3vEU/MA=
