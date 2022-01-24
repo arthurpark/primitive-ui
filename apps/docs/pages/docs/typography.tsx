@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Text } from '../../../dist';
+import { Text } from 'element-ui';
 import type {
   FontSize,
   FontWeight,
@@ -15,7 +15,7 @@ import type {
   VerticalAlign,
   Whitespace,
   WordBreak,
-} from '../../../dist/Text/types';
+} from 'element-ui';
 import { Screen } from 'components/Screen';
 import { Section } from 'components/Section';
 

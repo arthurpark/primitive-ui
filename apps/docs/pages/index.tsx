@@ -1,6 +1,6 @@
 import * as React from 'react';
 import Head from 'next/head';
-import { Box, Text, Stack, Columns } from '../../dist';
+import { Box, Text, Stack, Columns } from 'element-ui';
 import { Screen } from 'components/Screen';
 import { H1 } from 'components/Typography';
 

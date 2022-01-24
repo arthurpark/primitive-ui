@@ -1,5 +1,6 @@
 import * as React from 'react';
-import { Text, TextProps } from '../../../dist';
+import type { TextProps } from 'element-ui';
+import { Text } from 'element-ui';
 
 type HeadingProps = TextProps & {
   element: 'h1' | 'h2' | 'h3' | 'h4' | 'h5' | 'h6';

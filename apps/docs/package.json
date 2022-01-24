@@ -1,15 +1,11 @@
 {
-  "name": "example",
+  "name": "element-ui-docs",
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "cli": "npx ntl -A --exclude cli",
     "dev": "next dev",
     "build": "next build",
     "start": "next start"
-  },
-  "ntl": {
-    "descriptions": {}
   },
   "dependencies": {
     "next": "^11.1.2",
@@ -27,5 +23,8 @@
     "react": "../node_modules/react",
     "react-dom": "../node_modules/react-dom/profiling",
     "scheduler/tracing": "../node_modules/scheduler/tracing-profiling"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

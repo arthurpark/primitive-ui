@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Box, Color, Padding, Columns } from '../../../dist';
+import { Box, Color, Padding, Columns } from 'element-ui';
 import { Screen } from 'components/Screen';
 import { Section } from 'components/Section';
 

@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { FlexItem, Stack } from '../../dist';
+import { FlexItem, Stack } from 'element-ui';
 import { H1 } from './Typography';
 
 type Props = {

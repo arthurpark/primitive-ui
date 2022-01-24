@@ -8,3 +8,5 @@ dist
 build/**
 dist/**
 .next/**
+**/*/coverage
+graph-*.jpg

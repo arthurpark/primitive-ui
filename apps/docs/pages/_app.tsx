@@ -1,6 +1,6 @@
 import * as React from 'react';
 import Link from 'next/link';
-import { Box, Columns, FlexItem, Spacer } from '../../dist';
+import { Box, Columns, FlexItem, Spacer } from 'element-ui';
 
 import '../styles/globals.css';
 

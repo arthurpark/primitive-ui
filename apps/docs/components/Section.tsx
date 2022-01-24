@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Stack, FlexItem, Text, Link } from '../../dist';
+import { Stack, FlexItem, Text, Link } from 'element-ui';
 
 type Props = {
   title: string;

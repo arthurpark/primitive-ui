@@ -23,7 +23,7 @@ import {
   GradientFrom,
   GradientVia,
   GradientTo,
-} from './background';
+} from '../utils/background';
 
 export type BoxProps = HTMLAttributes<HTMLElement> & {
   element?: ElementType;
