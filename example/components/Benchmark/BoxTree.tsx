@@ -1,9 +1,9 @@
 import * as React from 'react';
-import { Box } from '../../../dist';
+import { Box, Color } from '../../../dist';
 
 export function Tree(props): JSX.Element {
   const { depth } = props;
-  const color = `gray-${(depth % 10) * 100}`;
+  const color = `gray-${(depth % 10) * 100}` as Color;
 
   return depth > 0 ? (
     <Box
