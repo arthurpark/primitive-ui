@@ -22,7 +22,7 @@
     "test:nocache": "jest --no-cache",
     "test:watch": "jest --watch",
     "lint": "eslint src --ext .js,.jsx,.ts,.tsx",
-    "prepare": "husky || true",
+    "prepare": "bun run build",
     "prerelease": "npm version prerelease --preid=next"
   },
   "ntl": {
